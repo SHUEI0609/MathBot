@@ -1,0 +1,26 @@
+{
+  "name": "integral-study-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "examples:build": "node scripts/build-examples.mjs",
+    "dev": "npm run examples:build && wrangler dev",
+    "deploy": "npm run examples:build && wrangler deploy",
+    "build": "npm run examples:build && wrangler deploy --dry-run",
+    "typecheck": "npm run examples:build && wrangler types --check && tsc --noEmit",
+    "test": "vitest run",
+    "register": "node --env-file=.dev.vars scripts/register-commands.mjs"
+  },
+  "dependencies": {
+    "discord-interactions": "latest",
+    "mathjs": "^15.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "latest",
+    "@types/node": "^26.1.1",
+    "typescript": "latest",
+    "vitest": "latest",
+    "wrangler": "latest"
+  }
+}

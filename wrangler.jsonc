@@ -1,0 +1,52 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "integral-study-discord-bot",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-07-14",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"vars": {
+		"PORTALAI_MODEL": "openai/gpt-5"
+	},
+	"kv_namespaces": [
+		{
+			"binding": "INTEGRAL_STORE",
+			"id": "efb82eff3e4744a3866edefe537b696f"
+		}
+	],
+	"queues": {
+		"producers": [
+			{
+				"binding": "PROBLEM_QUEUE",
+				"queue": "integral-problem-jobs"
+			}
+		],
+		"consumers": [
+			{
+				"queue": "integral-problem-jobs",
+				"max_batch_size": 1,
+				"max_batch_timeout": 1,
+				"max_retries": 2,
+				"retry_delay": 5
+			}
+		]
+	},
+	"triggers": {
+		// 22:00 UTC on the previous day = 07:00 JST.
+		"crons": [
+			"0 22 * * *"
+		]
+	},
+	"observability": {
+		"enabled": true,
+		"head_sampling_rate": 1
+	},
+	"d1_databases": [
+		{
+			"binding": "SCORE_DB",
+			"database_name": "integral-study-scores",
+			"database_id": "cf62787c-d9b5-4d52-88d0-17bd83bab853"
+		}
+	]
+}

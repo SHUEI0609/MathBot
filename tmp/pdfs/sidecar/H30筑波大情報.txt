@@ -1,0 +1,50 @@
+H30 FORK 14
+
+問題1 数学(1)
+
+(1) 関数げ(z) = e をマクローリン展開 (z =0のまわりでテイラー有展
+開) せよ。
+
+(2) UF OE (A) を用いて、次の極限値を求めよ。
+
+lim + mynety  +7  +
+non \ 1!    2!        (n—1)! nl
+
+(A) 数列 (fg)を に対して、  lim a, = のとき、
+
+。 dye bay
+lim ーーーーーーー = a
+nooo       n
+
+が成り立つ。
+
+(3) 上の性偶 (A) を証明せよ。
+H3O SURK iA
+
+問題2 数学 (2)
+実ベクトル空間 TP のベクトルY,,.……,v』。 が次の 2 つの条件を満た
+しているものとする>:
+
+(A) lyil=…= [val] =1
+(B) HARGS GRE (1... np HLT (vy. vy) =0
+
+RIEL, (, AW OAR || | SCOMMCERSREERY. &
+た, Vigee-: Vn の1 次結合によって表されるベクトル人金体からなる集
+BEV ETS. 以下の6)-(jv) を証明しなさい.
+
+(i) Yj,.…,Y。は1 次独立である.
+
+(i) 任意のベクトルxくが実数*,……,。 を用いて
+x= MEカ/
+j=)
+
+と表されるとき, KOVARAMO ro:
+
+n
+IIx|? = So 2?
+jal
+
+(iii) Vk WF の部分空間である.
+
+(iv) ビデであれば, wEV DOW EW EHIETIERONZ |
+ルwに対して v0... Vn WIE 1 次独立である.

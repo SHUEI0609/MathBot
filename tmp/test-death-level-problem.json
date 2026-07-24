@@ -1,0 +1,41 @@
+{
+  "id": "test-death-level-20260721",
+  "kind": "integral",
+  "title": "対称性を用いる定積分",
+  "problem": "次の定積分を求めよ。",
+  "problemLatex": "\\int_0^{\\pi/2}\\frac{x}{\\sin x+\\cos x}\\,dx",
+  "hint": "xをπ/2−xに置き換えた式と足し合わせる。",
+  "solution": "I=∫₀^{π/2} x/(sin x+cos x) dx とおく。xをπ/2−xに置き換えた式を元の式と加えると、2I=(π/2)J、J=∫₀^{π/2} dx/(sin x+cos x) となる。u=x−π/4 とおけば sin x+cos x=√2 cos u なので、J=(1/√2)∫₋π/4^π/4 sec u du=√2 ln(1+√2)。したがって I=π/(2√2) ln(1+√2)。",
+  "solutionSteps": [
+    {
+      "explanation": "積分をIとおく。",
+      "latex": "I=\\int_0^{\\pi/2}\\frac{x}{\\sin x+\\cos x}\\,dx"
+    },
+    {
+      "explanation": "変数を置き換える。",
+      "latex": "I=\\int_0^{\\pi/2}\\frac{\\frac{\\pi}{2}-x}{\\sin x+\\cos x}\\,dx"
+    },
+    {
+      "explanation": "二つの式を加えて対称性を使う。",
+      "latex": "2I=\\frac{\\pi}{2}\\int_0^{\\pi/2}\\frac{dx}{\\sin x+\\cos x}"
+    },
+    {
+      "explanation": "三角関数をまとめて補助積分を計算する。",
+      "latex": "\\int_0^{\\pi/2}\\frac{dx}{\\sin x+\\cos x}=\\sqrt{2}\\ln(1+\\sqrt{2})"
+    },
+    {
+      "explanation": "整理して積分値を得る。",
+      "latex": "I=\\frac{\\pi}{2\\sqrt{2}}\\ln(1+\\sqrt{2})"
+    }
+  ],
+  "answer": "π/(2√2) ln(1+√2)",
+  "answerLatex": "\\frac{\\pi}{2\\sqrt{2}}\\ln(1+\\sqrt{2})",
+  "grading": {
+    "mode": "value",
+    "variable": "x",
+    "referenceExpression": "pi/(2*sqrt(2))*log(1+sqrt(2))",
+    "integrandExpression": "x/(sin(x)+cos(x))"
+  },
+  "difficulty": "4",
+  "createdAt": "2026-07-21T00:00:00.000Z"
+}
